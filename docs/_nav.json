@@ -1,0 +1,7 @@
+[
+  {
+    "text": "Linux",
+    "link": "/linux/abcde",
+    "activeMatch": "^/linux/"
+  }
+]
