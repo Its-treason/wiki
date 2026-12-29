@@ -1,3 +1,5 @@
+Automatically mount storage devices.
+
 ## Structure
 
 Values are separated by one or more spaces.

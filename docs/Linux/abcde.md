@@ -1,6 +1,6 @@
 **abcde** (**a** **b**etter **CD** **e**ncoder) is a Linux terminal program for ripping CD's. It can automagically search for Music Metadata and encode the Music in various different formats.
 
-### Install (Debian)
+## Install (Debian)
 
 abcde is available in the official Repository. The `--no-install-recommends` should be used, because x11 will otherwise be installed.
 
@@ -12,9 +12,9 @@ A package for the target codec should also be installed
 
 apt install abcde flac --no-install-recommends
 
-### Usage
+## Usage
 
-#### Config
+### Config
 
 The config file for abcde is located under `~/.abcde.conf`.
 
@@ -31,13 +31,13 @@ PADTRACKS=y
 EJECTCD=y
 ```
 
-#### Ripping CD's
+### Ripping CD's
 
 After the config file is created `abcde` can be executed and will automatically start ripping the currently inserted Disk. abcde uses "CD Paranoia" to extract the Music and displaying the progress bar. You can see here: [https://www.xiph.org/paranoia/faq.html#progbar](https://www.xiph.org/paranoia/faq.html#progbar) what the different symbols mean.
 
 The `-N` can be used to make the process non-interactive, abcde will always use the first option for Metadata information.
 
-#### Moving "cover.jpg" back into the extraction folder
+### Moving "cover.jpg" back into the extraction folder
 
 If abcde found a Cover to the CD online, it will apply it to all extracted Tracks and will then create an "albumart_backup" folder inside the target folder. For Jellyfin and other Applications, it is useful to have the cover inside the target folder directly. This can be fixed with a script.
 

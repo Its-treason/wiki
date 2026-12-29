@@ -19,7 +19,6 @@ export default defineConfig({
   root: path.join(__dirname, 'docs'),
   lang: 'en',
   title: 'Timons wiki',
-  icon: '/rspress-icon.png',
   markdown: {
     remarkPlugins: [[wikiLink, { files, permalinks }]],
   },

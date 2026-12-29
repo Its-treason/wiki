@@ -1,4 +1,4 @@
-### Watchdog setup
+## Watchdog setup
 
 The Watchdog will ensure that the Raspberry Pi will restart in case it freezes.
 
@@ -22,7 +22,7 @@ $ dmesg | grep -i watchdog
 
 To test the watchdog, you can start a fork bomb to freeze the system, the watchdog should detect the freeze and automatically reboot. This fork bomb can be executed inside your shell: `:(){ :|:& };:` **This will freeze your system! Make sure nothing important is running in the background. It can take a few minutes before reboot.**
 
-### SSH key authorization
+## SSH key authorization
 
 By depositing the public key on the Raspberry Pi, you can connect using SSH without using a password.
 

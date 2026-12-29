@@ -1,3 +1,5 @@
+Certbot can create SSL certificates for your domain using Lets Encrypt as the CA.
+
 ## Install
 
 ### Snap Store
