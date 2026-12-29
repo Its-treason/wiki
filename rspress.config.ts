@@ -15,6 +15,16 @@ const permalinks = Object.fromEntries(
   ]),
 );
 
+// Images in docs/public are served from the site root: "dart.png" -> "/dart.png"
+const images = readdirSync('docs/public', { recursive: true })
+  .map((f) => String(f).replaceAll('\\', '/'))
+  .filter((f) => /\.(png|jpe?g|gif|svg|webp|avif)$/i.test(f));
+
+for (const f of images) {
+  files.push(f);
+  permalinks[f] = `/${f}`;
+}
+
 export default defineConfig({
   root: path.join(__dirname, 'docs'),
   lang: 'en',
