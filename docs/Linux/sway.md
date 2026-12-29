@@ -32,5 +32,3 @@ exec gtk-launch firefox
 assign [app_id="Spotify"] workspace number 10
 exec gtk-launch spotify-launcher
 ```
-
-![[dart_ritual.png]]

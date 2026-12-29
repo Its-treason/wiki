@@ -3,5 +3,10 @@
     "text": "Linux",
     "link": "/linux/abcde",
     "activeMatch": "^/linux/"
+  },
+  {
+    "text": "Games",
+    "link": "/games/gta 6",
+    "activeMatch": "^/games/"
   }
 ]

@@ -3,5 +3,10 @@
     "type": "dir",
     "name": "Linux",
     "label": "Linux"
+  },
+  {
+    "type": "dir",
+    "name": "Games",
+    "label": "Games"
   }
 ]
