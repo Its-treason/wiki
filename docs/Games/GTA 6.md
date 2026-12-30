@@ -1,4 +1,4 @@
-![[backroom_weed_front.svg]]![[backroom_weed_front.svg]]## Smash & Grab layouts
+## Smash & Grab layouts
 
 **Legend for symbols**
 ![[layout_legend.svg]]
