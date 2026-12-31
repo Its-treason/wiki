@@ -65,6 +65,13 @@
 
 ### Other Criminals
 
+#### Industrial Weed Grow
+
+![[industial_weed_grow.svg]]
+
+- Fucking huge, with a fucking lot of guards everywhere
+- Easy way to clear is to attract the cops with gunshots or grenades and waiting 2-3 in game hours until they have everything cleared.
+
 #### Gas Station Meth Front
 
 ![[gas_station_meth_front.svg]]
